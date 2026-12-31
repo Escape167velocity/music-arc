@@ -1,0 +1,47 @@
+{
+  "label": "TIDE RADIO    /    DEMO",
+  "shots": [
+    {
+      "scene": "night",
+      "seconds": 2.5,
+      "title": "零点出发",
+      "caption": "SIDE A    /    00.00"
+    },
+    {
+      "scene": "record",
+      "seconds": 2,
+      "title": "沿岸灯火",
+      "caption": "TRACK  01    /    灯塔来信"
+    },
+    {
+      "scene": "wall",
+      "seconds": 2.25,
+      "title": "72 张唱片",
+      "caption": "ON THE SHELF"
+    },
+    {
+      "scene": "clock",
+      "seconds": 1.75,
+      "title": "12,640 分钟",
+      "caption": "TIME SPENT LISTENING"
+    },
+    {
+      "scene": "bands",
+      "seconds": 1.75,
+      "title": "43 种曲风",
+      "caption": "FROM JAZZ TO INDIE"
+    },
+    {
+      "scene": "hills",
+      "seconds": 1.75,
+      "title": "海风",
+      "caption": "年度关键词"
+    },
+    {
+      "scene": "dawn",
+      "seconds": 3,
+      "title": "潮汐来信",
+      "caption": "SIDE B    /    06.12"
+    }
+  ]
+}

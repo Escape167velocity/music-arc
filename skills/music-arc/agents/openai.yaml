@@ -1,0 +1,4 @@
+interface:
+  display_name: "Music Arc · 听歌弧度"
+  short_description: "把年度听歌报告和随记剪成弧线匹配的个人音乐短片，支持横竖屏"
+  default_prompt: "请用 $music-arc 阅读这个文件夹里的听歌报告和随记，找到适合首尾呼应的物件，帮我做一段弧度样片。"
